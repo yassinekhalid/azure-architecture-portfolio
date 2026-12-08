@@ -9,7 +9,7 @@ Landing zone de l'entreprise fictive **Miyco** : une platform landing zone et tr
 ## Projets
 | Projet | Sujet | Statut |
 |---|---|---|
-| [01-platform-foundation](01-platform-foundation) | Gouvernance, identité, hub-and-spoke, DNS privé | En cours |
+| 01-platform-foundation | Gouvernance, identité, hub-and-spoke, DNS privé | En cours |
 | 02-cloud-native-app | Container Apps, données, API Management, Private Endpoints | À venir |
 | 03-secure-rag-platform | RAG sécurisé avec Foundry et Azure AI Search | À venir |
 | 04-multi-agent-system | Agents, MCP, prêt pour la production | À venir |
