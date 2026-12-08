@@ -5,3 +5,4 @@
 crash.log
 backend.hcl
 cmd.txt
+!*.tfvars.example
